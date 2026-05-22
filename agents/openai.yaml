@@ -1,0 +1,4 @@
+interface:
+  display_name: "Product Photo Mode Router"
+  short_description: "Route product image requests to the right format"
+  default_prompt: "Use $product-photo-mode-router to choose the right product photo format for my product creative."
